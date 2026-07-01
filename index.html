@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ถึงคุณเกมของเค้า 💗</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: "Prompt",sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#ffd6e8,#ffeef7);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+overflow:hidden;
+}
+
+.container{
+text-align:center;
+background:white;
+padding:40px;
+border-radius:25px;
+box-shadow:0 10px 30px rgba(0,0,0,.15);
+max-width:600px;
+animation:fade 1s;
+}
+
+h1{
+color:#ff4d8d;
+margin-bottom:20px;
+}
+
+p{
+font-size:20px;
+line-height:1.8;
+color:#555;
+}
+
+button{
+margin-top:30px;
+padding:15px 35px;
+border:none;
+border-radius:40px;
+background:#ff5fa2;
+color:white;
+font-size:20px;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+img{
+width:220px;
+margin:20px;
+}
+
+#message{
+display:none;
+animation:fade 1s;
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(20px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.heart{
+position:absolute;
+font-size:24px;
+animation:float 6s linear infinite;
+}
+
+@keyframes float{
+0%{
+transform:translateY(100vh);
+opacity:0;
+}
+20%{
+opacity:1;
+}
+100%{
+transform:translateY(-120vh);
+opacity:0;
+}
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<div id="start">
+
+<h1>🐱 ถึงคุณเกมของเค้า 💗</h1>
+
+<img src="https://cataas.com/cat/cute" alt="cat">
+
+<h2>เค้ามีของขวัญให้คุณนะ</h2>
+
+<button onclick="openGift()">🎁 เปิดของขวัญ</button>
+
+</div>
+
+<div id="message">
+
+<h1>คุณเกมของเค้า 🥺💗</h1>
+
+<p>
+
+เค้าขอโทษนะ...
+
+ที่บางครั้งทำตัวไม่น่ารัก
+
+ทำให้คุณเสียใจ
+
+ทำให้คุณต้องคิดมาก
+
+เค้ารักคุณมากจริง ๆ
+
+ขอบคุณที่ยังอยู่ข้างเค้า
+
+เค้าจะพยายามเป็นคนที่ดีขึ้น
+
+และจะดูแลความรู้สึกของคุณให้ดีที่สุด
+
+❤️
+
+รักคุณเกมที่สุดเลย
+
+</p>
+
+<br>
+
+<h2>🐱💗</h2>
+
+</div>
+
+</div>
+
+<script>
+
+function openGift(){
+
+document.getElementById("start").style.display="none";
+
+document.getElementById("message").style.display="block";
+
+}
+
+setInterval(()=>{
+
+let heart=document.createElement("div");
+
+heart.className="heart";
+
+heart.innerHTML="💗";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.animationDuration=(Math.random()*3+4)+"s";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>heart.remove(),7000);
+
+},300);
+
+</script>
+
+</body>
+</html>
